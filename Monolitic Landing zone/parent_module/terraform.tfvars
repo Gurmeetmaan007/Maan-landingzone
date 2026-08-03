@@ -3,6 +3,11 @@ resource_groups= {
     name = "maan_rg"
     location = "West Europe"
     }
+     resource_group2 ={
+    name = "maan_rg"
+    location = "West Europe"
+    }
+    
 }
 
 virtual_networks ={
